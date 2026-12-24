@@ -2,7 +2,7 @@
 
 ### [Browse the printers](https://printermuseum.xyz/) · [Brands](https://printermuseum.xyz/brands/) · [Compare](https://printermuseum.xyz/compare/) · [Parts](https://printermuseum.xyz/parts/) · [Files](https://printermuseum.xyz/files/) · [Help](https://printermuseum.xyz/help/)
 
-More than 450 printers from over 40 brands, with specs, sources, manuals, firmware and CAD, so the machines can still be run,
+450 printers from over 40 brands, with specs, sources, manuals, firmware and CAD, so the machines can still be run,
 repaired and rebuilt.
 
 <table>
@@ -26,11 +26,9 @@ repaired and rebuilt.
 
 ## Saved files
 
-| | |
-|---|---|
-| **[LulzBot](https://github.com/printermuseum/lulzbot)** | Printers, parts, manuals and firmware from LulzBot's own servers |
-| **[Printrbot](https://github.com/printermuseum/printrbot)** | Printrbot's own open designs |
-| **[E3D](https://github.com/printermuseum/e3d-site)** · **[Bondtech](https://github.com/printermuseum/bondtech-site)** · **[713 Maker](https://github.com/printermuseum/713-maker-site)** | Copies of the shops' websites: drawings, guides and product pages |
+- **[LulzBot](https://github.com/printermuseum/lulzbot)**: printers, parts, manuals and firmware from LulzBot's own servers
+- **[Printrbot](https://github.com/printermuseum/printrbot)**: Printrbot's own open designs
+- **[E3D](https://github.com/printermuseum/e3d-site)**, **[Bondtech](https://github.com/printermuseum/bondtech-site)** and **[713 Maker](https://github.com/printermuseum/713-maker-site)**: copies of the shops' websites, with drawings, guides and product pages
 
 ## Firmware, slicers and hardware
 
