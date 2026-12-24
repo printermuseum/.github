@@ -2,7 +2,7 @@
 
 ### [Browse the printers](https://printermuseum.xyz/) · [Brands](https://printermuseum.xyz/brands/) · [Compare](https://printermuseum.xyz/compare/) · [Parts](https://printermuseum.xyz/parts/) · [Files](https://printermuseum.xyz/files/) · [Help](https://printermuseum.xyz/help/)
 
-More than 650 printers from almost 60 brands, with specs, sources, manuals, firmware and CAD, so the machines can still be run,
+More than 700 printers from over 75 brands and projects, with specs, sources, manuals, firmware and CAD, so the machines can still be run,
 repaired and rebuilt.
 
 <table>
