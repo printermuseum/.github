@@ -13,3 +13,9 @@ The picture GitHub shows when a repository is shared. GitHub only takes these by
 | bondtech-site | [bondtech-site.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/bondtech-site.png) | [settings](https://github.com/printermuseum/bondtech-site/settings) |
 | 713-maker-site | [713-maker-site.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/713-maker-site.png) | [settings](https://github.com/printermuseum/713-maker-site/settings) |
 | .github | [org.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/org.png) | [settings](https://github.com/printermuseum/.github/settings) |
+| boards | [boards.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/boards.png) | [settings](https://github.com/printermuseum/boards/settings) |
+| reprap-wiki | [reprap-wiki.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/reprap-wiki.png) | [settings](https://github.com/printermuseum/reprap-wiki/settings) |
+| ldo-docs | [ldo-docs.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/ldo-docs.png) | [settings](https://github.com/printermuseum/ldo-docs/settings) |
+| iagent-site | [iagent-site.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/iagent-site.png) | [settings](https://github.com/printermuseum/iagent-site/settings) |
+| qu-bd | [qu-bd.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/qu-bd.png) | [settings](https://github.com/printermuseum/qu-bd/settings) |
+| jubilee-wiki | [jubilee-wiki.png](https://raw.githubusercontent.com/printermuseum/.github/main/social/jubilee-wiki.png) | [settings](https://github.com/printermuseum/jubilee-wiki/settings) |
